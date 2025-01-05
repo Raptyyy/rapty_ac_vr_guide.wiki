@@ -1,4 +1,4 @@
-### 1. [Home](#1-prerequisites)
+### 1. [Home](https://github.com/Raptyyy/rapty_ac_vr_guide/wiki)
 ### 2. [Basic VR Setup](#2-basic-vr-setup)
 ### 3. [Setting up Custom Shaders Patch (CSP)](#3-setting-up-custom-shaders-patch-csp)
 ### 4. [Setting up Pure](#4-setting-up-pure)
