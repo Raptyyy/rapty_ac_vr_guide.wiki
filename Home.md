@@ -11,9 +11,9 @@ If you have anything useful to add to the guide or see a mistake, feel free to m
 > [Custom Shaders Patch Discord](https://discord.gg/zN4XtmZ4Jf)
 
 Quick links: 
-- [Settings Presets](#5-video-and-csp-presets)
-- [What is Foveated Rendering](#6-what-is-foveated-rendering)  
-- [OpenComposite and OpenXR Toolkit](#9-opencomposite-and-openxr-toolkit)  
+- [Settings Presets](https://github.com/Raptyyy/rapty_ac_vr_guide/wiki/4.-Video-and-CSP-presets)
+- [What is Foveated Rendering](https://github.com/Raptyyy/rapty_ac_vr_guide/wiki/5.-Foveated-Rendering)  
+- [OpenComposite and OpenXR Toolkit](https://github.com/Raptyyy/rapty_ac_vr_guide/wiki/8.-OpenComposite-and-OpenXR-Toolkit)  
 
 Prerequisites
 - Non-pirated copy of Assetto Corsa (Pirated copies do not get any support or help in the CSP discord)  
